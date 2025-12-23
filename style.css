@@ -1,0 +1,702 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+*{
+    margin:0;
+    box-sizing: border-box;
+    padding: 0;
+    font-family: "Poppins", sans-serif;
+    
+}
+
+body{
+    border:10px solid white;
+    
+    
+}
+
+.head{
+    display:flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color:transparent;
+    padding: 15px;
+}
+.shop{
+    margin-top: 10px;
+    border-bottom: 2px solid rgb(255, 166, 0);
+    color: white;
+}
+
+.menu ul li{
+    margin-top: 10px;
+    list-style-type: none;
+    display:inline-block;
+    padding: 12px;
+    border-bottom: 2px solid transparent; 
+    transition: border-color 0.5s ease; 
+    cursor: pointer;
+    color: white;
+    position:relative;
+
+}
+.menu ul li:hover{
+    color: rgb(235, 177, 19);
+    border-bottom-color: rgb(255, 166, 0);
+
+}
+.sub-menu{
+    display:none;
+    position: absolute;
+    top:100%;
+    left:0;
+    z-index: 2;
+
+}
+.card:hover .sub-menu{
+    display:block;
+
+
+}
+
+.sub-card{
+    display:block;
+    background-color: transparent;
+    backdrop-filter: blur(5px);
+    box-shadow: 0 2px 2px;
+    width:100px;
+
+}
+
+
+.hero{
+  background-image: url('img/coco.jpg');
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  height:100vh;
+  position: relative;
+  background-attachment: fixed;
+  
+  
+  
+}
+.menubar{
+    display: none;
+
+}
+
+.centre{
+    text-align: center;
+    margin-top: 50px;
+    background-color: transparent;
+    backdrop-filter: blur(5px);
+    width: 800px;
+    height: 410px;
+    position: absolute;
+    left:270px;
+    border-radius: 50px;
+    padding: 10px;
+    
+
+}
+
+.heading{
+    color:white;
+    font-family: "Poppins", sans-serif;
+    font-size:90px ;
+    font-weight: 400;
+    display: inline-block;
+    border-bottom: 3px solid rgb(255, 166, 0);
+    
+   
+    
+}
+
+
+.curve{
+    color: rgb(255, 166, 0);
+    font-size: 60px;
+    font-style: italic;
+    font-weight: 230;
+    font-family:"Poppins", sans-serif;
+}
+.to{
+    color: rgb(255, 166, 0);
+    font-size: 25px;
+    font-family:"Poppins", sans-serif;
+    font-style: italic;
+    font-weight: 230;
+    
+
+}
+
+.para{
+  color:white;
+  font-family:"Poppins", sans-serif;
+  font-style: italic;
+  font-weight: 300;
+  font-size: 20px;
+  margin-top: 8px;
+}
+
+.btn{
+    background-color: rgb(255, 166, 0);
+    width:130px;
+    color:white;
+    border-radius: 25px;
+    padding: 12px;
+    margin-top: 20px;
+    outline: none;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    opacity: 1;
+}
+
+.slide1{
+    background-color: white;
+    display: flex;
+    justify-content: space-around;
+    padding: 30px;
+    position: relative;
+    height: 415px;
+    
+    
+}
+
+.left{
+    text-align: center;
+    position:absolute;
+    left:20px;
+    width:680px;
+}
+.dis{
+    color: rgb(255, 166, 0);
+    font-size: 40px;
+    font-style: italic;
+    font-weight: 230;
+    font-family:"Poppins", sans-serif;
+    display: inline-block;
+    border-bottom: 2px solid rgb(255, 166, 0);
+}
+.story{
+    font-size: 38px;
+    font-weight: 400;
+    
+}
+
+.par{
+    color:rgb(48, 47, 47);
+    font-size: 15px;
+}
+.about{
+    color: rgb(255, 166, 0);
+    font-size: 25px;
+    font-weight: 230;
+    text-decoration: underline solid rgb(255, 166, 0);
+    margin-top: 20px;
+
+
+}
+
+.right{
+    display: flex;
+    justify-content: space-around;
+    position: absolute;
+    right:40px;
+}
+.star{
+    width: 20px;
+    height: 20px;
+}
+.table,.spoon{
+    width:250px;
+    height: 350px;
+    margin-left:20px;
+}
+
+.slide2{
+    height:400px;
+    background-attachment: fixed;
+    background-image: url('img/c1.jpg');
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: relative;
+
+}
+.taste{
+    color: rgb(255, 166, 0);
+    font-size: 60px;
+    font-style: italic;
+    font-weight: 230;
+    font-family:"Poppins", sans-serif;
+    text-align: center;
+    padding-top: 80px;
+}
+.res{
+    color:white;
+    text-align: center;
+    font-size: 50px;
+    font-weight: 500;
+
+}
+
+.slide3{
+    background-color: white;
+    display: flex;
+    justify-content: space-around;
+    padding: 30px;
+    position: relative;
+    height: 468px;
+    
+
+}
+.left-side{
+    
+    position:absolute;
+    left:8px;
+    width:680px;
+    display: block;
+    margin-right: 20px;
+ 
+   
+
+}
+
+.tab{
+    padding: 8px;
+    width:300px;
+    height: 200px;
+}
+.right-side{
+    text-align: center;
+    position:absolute;
+    right:20px;
+    width:680px;
+    padding: 20px;
+    
+    
+}
+.dis1{
+    
+    color: rgb(255, 166, 0);
+    font-size: 40px;
+    font-style: italic;
+    font-weight: 230;
+    font-family:"Poppins", sans-serif;
+    display: inline-block;
+    border-bottom: 2px solid rgb(255, 166, 0);
+
+}
+.story1{
+     font-size: 38px;
+    font-weight: 400;
+    
+    
+}
+.slide4{
+    height:400px;
+    background-attachment: fixed;
+    background-image: url('img/c2.jpg');
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: relative;
+
+}
+.table,.spoon{
+    width:250px;
+    height: 350px;
+    margin-left:20px;
+}
+
+.slide5{
+    color:white;
+    background-color: black;
+    text-align: center;
+    height: 500px;
+    position: relative;
+}
+
+.end{
+    position: absolute;
+    left: 368px;
+    padding: 30px;
+    width: 600px;
+}
+
+.coffee{
+    font-weight: 300;
+    padding-bottom: 20px;
+}
+.graph{
+    padding-top: 20px;
+
+}
+.l{
+    position: absolute;
+    top:320px;
+    left:380px;
+
+}
+.r{
+    position: absolute;
+    top:320px;
+    right:300px;
+
+}
+
+.reach{
+    font-weight: 500;
+    padding-bottom: 5px;
+}
+
+.icons{
+    width: 30px;
+    height: 30px;
+    padding: 3px;
+}
+.texts{
+    padding:8px;
+    width: 300px;
+    border-radius: 2px;
+    outline: none;
+    border: none;
+    position: relative;
+
+}
+.mail{
+    position: absolute;
+    right:20px;
+    width: 25px;
+    height: 25px;
+    bottom: 5px;
+
+}
+
+.rights{
+    background-color: rgb(31, 27, 27);
+    color:rgb(204, 203, 203);
+    
+   
+}
+.copy{
+    background-color: transparent;
+    text-align: center;
+    padding: 20px;
+    
+
+    
+   
+
+}
+.copy1{
+   font-weight: 200;
+}
+
+.pair{
+    font-weight: 200;
+}
+@media screen and (min-width:320px) and (max-width:480px){
+.head{
+   display: block;
+   position: relative;
+}
+.shop{
+   font-size: 15px;
+   text-align: center;
+            
+}
+.menubar {
+  display: inline-block;
+  width: 25px;
+  height: 25px;
+  position: absolute;
+  top: 38px;
+  cursor: pointer;
+  z-index: 1001;
+}
+
+
+.menu {
+  position: fixed;
+  top: 0px;
+  left: -100%;
+  width: 180px;
+  height: 580px;
+  background-color: rgba(0, 0, 0, 0);
+  backdrop-filter: blur(10px);
+  transition: left 0.4s ease-in-out;
+  z-index: 1000;
+  overflow-y: auto;
+  padding: 20px 0;
+}
+
+.menu.active {
+  left: 0;
+}
+
+
+.menu ul {
+  list-style: none;
+  margin: 60px 8px;
+  padding: 0;
+
+}
+
+
+.menu ul li {
+  display: block;
+  position: relative; 
+  padding: 12px 16px;
+  margin-bottom: 8px;
+  backdrop-filter: blur(6px);
+  border-radius: 6px;
+  cursor: pointer;
+  color: white;
+  transition: background-color 0.3s ease;
+}
+
+.menu ul li:hover {
+
+  color: rgb(255, 200, 80);
+}
+
+a{
+    text-decoration: none;
+}
+
+.sub-menu {
+  display: none;
+  position: relative; 
+  backdrop-filter: blur(6px);
+  border-radius: 6px;
+  margin-top: 5px;
+  padding: 5px 0;
+  
+ 
+ 
+}
+
+
+.card:hover .sub-menu {
+  display: block;
+}
+
+
+.sub-card {
+  display: block;
+  padding: 10px 20px;
+  color: white;
+  width: 100%;
+  transition: 0.8s ease-in-out;
+}
+
+.sub-card:last-child {
+  border-bottom: none;
+}
+
+.sub-card:hover {
+  
+  color: rgb(255, 200, 80);
+
+}
+
+.centre{
+    text-align: center;
+    margin-top: 50px;
+    padding: 10px;
+    background-color: transparent;
+    backdrop-filter: blur(5px);
+    position: absolute;
+    left:10px;
+    width:280px;
+    height: 300px;
+}
+.heading{
+    font-size: 50px;
+}
+.curve{
+    font-size: 35px;
+}
+.to{
+    font-size: 25px;
+}
+
+.para{
+    font-size: 18px;
+}
+.btn{
+    font-size: 14px;
+    padding: 12px;
+}
+
+.slide1{
+    display: block;
+    height:560px;
+}
+
+.left{
+    display: block;
+    position:absolute;
+    left:0px;
+    width:100%;
+   
+
+}
+.right{
+    display:flex;
+    position: absolute;
+    top:340px;
+    align-items: center;
+    justify-content:space-around;
+    right:0px;
+  
+}
+.table,.spoon{
+    width:140px;
+    height:200px;
+}
+.par{
+    font-size: 14px;
+}
+.about{
+    font-size: 20px;
+}
+.dis{
+    font-size: 30px;
+}
+.dis1{
+    font-size: 30px;
+}
+.taste{ 
+
+    font-size: 40px;
+    padding-top: 125px;
+}
+.res{
+    color:white;
+    text-align: center;
+    font-size: 30px;
+    font-weight: 500;
+
+}
+.slide3{
+    background-color: white;
+    width: 100%;
+    padding: 30px;
+    position: relative;
+    height: 630px;
+    
+
+}
+.left-side{
+    width:300px;
+    position:absolute;
+    left:0px;
+    display:flex;
+    margin-right: 10px;
+    flex-wrap: wrap;    
+ 
+}
+
+.tab{
+    
+    width:150px;
+    height: 120px;
+
+}
+
+.right-side{
+    width: 100%;
+    position: absolute;
+    top:260px;
+    left: 0px;
+    right: 0px;
+  
+}
+
+.slide5{
+    position: relative;
+    height: auto;
+    min-height: 400px;
+    padding-bottom: 20px;
+}
+.end{
+    position: relative;
+    left: 0;
+    width: 100%;
+    font-size: 15px;
+    padding: 20px 10px;
+    margin-bottom: 20px;
+
+}
+.l{
+    position: relative;
+    width: 100%;
+    padding: 20px 0;
+    text-align: center;
+    top: 0;
+    left: 0;
+}
+.reach{
+    position: relative;
+    left: 0;
+    top: 0;
+    right: 0;
+    font-size: 20px;
+    width: 100%;
+    margin-bottom: 15px;
+    display: block;
+   
+}
+.icons{
+    position: relative;
+    display: inline-block;
+    font-size: 20px;
+    width: 30px;
+    height: 30px;
+    margin: 0 5px;
+    z-index: 3;
+   
+
+}
+.r{
+    position: relative;
+    width: 100%;
+    padding: 20px 0;
+    text-align: center;
+    top: 0;
+    left: 0;
+    margin-top: 20px;
+}
+.r form{
+    display: inline-block;
+    position: relative;
+    margin-bottom: 0;
+}
+.texts{
+    padding: 8px 40px 8px 8px;
+    width: 250px;
+    border-radius: 2px;
+    outline: none;
+    border: none;
+    position: relative;
+    margin: 10px auto;
+    display: block;
+}
+.mail{
+  
+   position: absolute;
+   left: 80%;
+   top: 58%;
+   width: 25px;
+   height: 25px;
+
+}
+
+}
+
+
+
